@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container" aria-live="polite">
+    <h1 class="title"><center>Number Guessing Game</center></h1>
+    <p class="description">Guess the randomly selected number between 1 and 20. Keep track of your score and try to beat your best attempt.</p>
+    <div class="range">Guess range: 1 - 20</div>
+
+    <div class="secret-block">
+      <div class="secret-number" id="secretNumberDisplay">?</div>
+      <p class="secret-meta">Hidden number<br>Guess it before your score reaches 0.</p>
+    </div>
+
+    <div class="field-row">
+      <label for="guessInput">Your guess</label>
+      <input id="guessInput" type="number" min="1" max="20" placeholder="Enter a number" autocomplete="off" />
+    </div>
+
+    <div class="button-row">
+      <button class="guess-btn" id="guessBtn">Guess</button>
+      <button class="reset-btn" id="resetBtn" type="button">Reset Game</button>
+    </div>
+
+    <section class="status-card">
+      <p class="status-text" id="message">Start by entering a number and clicking Guess.</p>
+      <p class="hint" id="hintText">Good luck!</p>
+      <div class="scoreboard">
+        <div class="score-item">
+          <strong>Current Score</strong>
+          <span class="score-value" id="currentScore">20</span>
+        </div>
+        <div class="score-item">
+          <strong>High Score</strong>
+          <span class="score-value" id="highScore">0</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
